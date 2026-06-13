@@ -1,0 +1,20 @@
+version: '3.8'
+services:
+  feedrank:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - feedrank_data:/app/data
+    environment:
+      - PYTHONUNBUFFERED=1
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY:-}
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/api/stats"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+volumes:
+  feedrank_data:

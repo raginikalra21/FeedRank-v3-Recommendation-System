@@ -1,0 +1,42 @@
+# Environment Variables
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual Environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Data and Models
+data/
+models/
+*.pkl
+*.h5
+*.pt
+*.pth
+*.ckpt
+*.csv
+
+# Build Files
+build/
+dist/
+
+# Node Modules
+node_modules/
